@@ -1,7 +1,7 @@
 
 ---
 
-## 🧱 Deskripsi Kelas
+##  Deskripsi Kelas
 
 ### `KatalogBukuOnline`
 - Menyediakan **menu utama** untuk berinteraksi dengan pengguna.
@@ -22,7 +22,7 @@
 
 ---
 
-## 🧠 Contoh Alur Program
+##  Contoh Alur Program
 
 1️⃣ Pilih menu **Tambah Buku** → masukkan judul dan penulis.  
 2️⃣ Pilih menu **Lihat Daftar Buku** → tampilkan semua buku.  
@@ -41,6 +41,6 @@
 
 ---
 
-> ⚠️ Catatan:  
+>  Catatan:  
 > Program ini hanya menyimpan data selama program berjalan.  
 > Setelah aplikasi ditutup, semua data akan hilang karena belum menggunakan sistem penyimpanan permanen.
